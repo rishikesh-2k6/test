@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Working of Hyperlinks in HTML</title>
+</head>
+<body>
+
+    <h1 id="top">Understanding Hyperlinks in HTML</h1>
+    <p>Hyperlinks allow users to navigate between web pages, websites, or sections within the same page using the anchor tag (<code>&lt;a&gt;</code>).</p>
+
+    <!-- 1. The href Attribute -->
+    <h2>1. The <code>href</code> Attribute (Hypertext Reference)</h2>
+    <p>The <code>href</code> attribute specifies the destination URL or address of the link.</p>
+    <ul>
+        <li>
+            <strong>External Website Link:</strong> 
+            <a href="https://youtube.com">Visit YouTube</a>
+        </li>
+        <li>
+            <strong>Email Link (<code>mailto:</code>):</strong> 
+            <a href="mailto:example@email.com">Send an Email</a>
+        </li>
+        <li>
+            <strong>Internal Page Section Link (<code>#id</code>):</strong> 
+            <a href="#summary">Jump to Key Attributes Summary</a>
+        </li>
+    </ul>
+
+    <!-- 2. The target Attribute -->
+    <h2>2. The <code>target</code> Attribute</h2>
+    <p>The <code>target</code> attribute controls where the linked document will open when clicked.</p>
+    <ul>
+        <li>
+            <strong><code>target="_self"</code> (Default):</strong> Opens the link in the same browser tab/window.<br>
+            <a href="https://youtube.com" target="_self">Open YouTube in the Same Tab</a>
+        </li>
+        <br>
+        <li>
+            <strong><code>target="_blank"</code>:</strong> Opens the link in a new browser tab or window.<br>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">Open YouTube in a New Tab</a>
+        </li>
+        <br>
+        <li>
+            <strong><code>target="_parent"</code>:</strong> Opens the link in the parent frame (used when the page is inside an <code>&lt;iframe&gt;</code>).<br>
+            <a href="https://youtube.com" target="_parent">Open YouTube in Parent Frame</a>
+        </li>
+        <br>
+        <li>
+            <strong><code>target="_top"</code>:</strong> Opens the link in the full body of the browser window, breaking out of all frames.<br>
+            <a href="https://youtube.com" target="_top">Open YouTube in Full Window</a>
+        </li>
+    </ul>
+
+    <!-- Summary Section -->
+    <h2 id="summary">Key Attributes Summary</h2>
+    <dl>
+        <dt><code>&lt;a&gt;</code></dt>
+        <dd>The anchor tag used to define a hyperlink.</dd>
+
+        <dt><code>href</code></dt>
+        <dd>Defines the destination URL, file path, email address, or page anchor.</dd>
+
+        <dt><code>target</code></dt>
+        <dd>Specifies the browsing context (such as <code>_self</code> or <code>_blank</code>) where the linked page opens.</dd>
+
+        <dt><code>rel="noopener noreferrer"</code></dt>
+        <dd>A recommended security attribute used alongside <code>target="_blank"</code> to prevent the new tab from accessing the original page.</dd>
+    </dl>
+
+    <p><a href="#top">Back to Top</a></p>
+
+</body>
+</html>
